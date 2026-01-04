@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Python - reto-modulos",
+			"type": "shell",
+			"command": "/Users/macbookpro/Desktop/py-reto-modulos/.venv/bin/python",
+			"args": [
+				"reto-modulos.py"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
